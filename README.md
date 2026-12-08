@@ -1,0 +1,31 @@
+# CS-365 Virtual and Augmented Reality Labs
+
+Lab work for **CS-365 Virtual and Augmented Reality**, NUST SEECS (Fall 2026).
+
+Each lab has its own folder with a README, an implementation guide, the lab manual and screenshots, so it can be followed and reproduced from scratch.
+
+## Labs
+
+| Lab | Topic | What is done | Folder |
+|---|---|---|---|
+| 01 | Introduction to Virtual Environment Development | Unity ID and licence, Unity Hub, editor windows and layouts, coordinate system, Scene navigation | [Lab01-Intro-to-Unity](Lab01-Intro-to-Unity) |
+| 02 | Building and Navigating 3D Worlds | Scenes, transforms, parent-child hierarchy, terrain, vegetation, skybox, Windows build | Coming soon |
+| 03 | Controlling GameObject Behaviour | Physics, prefabs and C# scripting | Coming soon |
+| 04 | VR Scene Setup | XR Plug-in Management, XR Interaction Toolkit, Android VR build | Coming soon |
+| 05 | Locomotion in VR | Continuous movement, turning, teleportation, gravity and jumping | Coming soon |
+| 06 | User Interface in VR | World-space canvas, UI interaction, scene switching | Coming soon |
+| 07 | 3D Model Design (Blender) | A house and a fruit basket from basic meshes, FBX export | Coming soon |
+| 08 | 3D Model Design II (Blender) | Modifiers, sculpting, UV mapping and texturing | Coming soon |
+| 09 | Hand Interaction | Grabbing, sockets and poking | Coming soon |
+| 10 | Physics and Scoring System | Throwable objects, a target game, scoring and saved best score | Coming soon |
+| 11 | Gaze Interaction | Selecting and interacting with objects by looking at them | Coming soon |
+
+## Tools
+
+Unity 6.3 LTS (URP), XR Interaction Toolkit 3.x, Blender.
+
+## Author
+
+**Muhammad Musab Abdullah**, BESE 14-A, NUST SEECS
+Lab Instructor: Mr. Moeed Ahmed · Course Instructor: Dr. Shahzad Rasool
+[GitHub](https://github.com/M-Musab-A-23) · [LinkedIn](https://linkedin.com/in/muhammadmusababdullah)
