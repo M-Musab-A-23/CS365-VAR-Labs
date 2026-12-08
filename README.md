@@ -24,6 +24,10 @@ Each lab has its own folder with a README, an implementation guide, the lab manu
 
 Unity 6.3 LTS (URP), XR Interaction Toolkit 3.x, Blender.
 
+## Using this repository
+
+This repository is public and anyone can use it. The work is released under the [MIT License](LICENSE). Lab manuals remain the property of the course staff.
+
 ## Author
 
 **Muhammad Musab Abdullah**, BESE 14-A, NUST SEECS
