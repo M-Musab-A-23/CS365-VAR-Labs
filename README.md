@@ -1,4 +1,4 @@
-# CS-365 Virtual and Augmented Reality Labs
+﻿# CS-365 Virtual and Augmented Reality Labs
 
 Lab work for **CS-365 Virtual and Augmented Reality**, NUST SEECS (Fall 2026).
 
@@ -9,7 +9,7 @@ Each lab has its own folder with a README, an implementation guide, the lab manu
 | Lab | Topic | What is done | Folder |
 |---|---|---|---|
 | 01 | Introduction to Virtual Environment Development | Unity ID and licence, Unity Hub, editor windows and layouts, coordinate system, Scene navigation | [Lab01-Intro-to-Unity](Lab01-Intro-to-Unity) |
-| 02 | Building and Navigating 3D Worlds | Scenes, transforms, parent-child hierarchy, terrain, vegetation, skybox, Windows build | Coming soon |
+| 02 | Building and Navigating 3D Worlds | Scenes, transforms, parent-child hierarchy, terrain, vegetation, skybox, Windows build | [Lab02-3D-Worlds-and-Terrain](Lab02-3D-Worlds-and-Terrain) |
 | 03 | Controlling GameObject Behaviour | Physics, prefabs and C# scripting | Coming soon |
 | 04 | VR Scene Setup | XR Plug-in Management, XR Interaction Toolkit, Android VR build | Coming soon |
 | 05 | Locomotion in VR | Continuous movement, turning, teleportation, gravity and jumping | Coming soon |
@@ -31,5 +31,5 @@ This repository is public and anyone can use it. The work is released under the 
 ## Author
 
 **Muhammad Musab Abdullah**, BESE 14-A, NUST SEECS
-Lab Instructor: Mr. Moeed Ahmed · Course Instructor: Dr. Shahzad Rasool
-[GitHub](https://github.com/M-Musab-A-23) · [LinkedIn](https://linkedin.com/in/muhammadmusababdullah)
+Lab Instructor: Mr. Moeed Ahmed Â· Course Instructor: Dr. Shahzad Rasool
+[GitHub](https://github.com/M-Musab-A-23) Â· [LinkedIn](https://linkedin.com/in/muhammadmusababdullah)
