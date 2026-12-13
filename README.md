@@ -10,7 +10,7 @@ Each lab has its own folder with a README, an implementation guide, the lab manu
 |---|---|---|---|
 | 01 | Introduction to Virtual Environment Development | Unity ID and licence, Unity Hub, editor windows and layouts, coordinate system, Scene navigation | [Lab01-Intro-to-Unity](Lab01-Intro-to-Unity) |
 | 02 | Building and Navigating 3D Worlds | Scenes, transforms, parent-child hierarchy, terrain, vegetation, skybox, Windows build | [Lab02-3D-Worlds-and-Terrain](Lab02-3D-Worlds-and-Terrain) |
-| 03 | Controlling GameObject Behaviour | Physics, prefabs and C# scripting | Coming soon |
+| 03 | Controlling GameObject Behaviour | Physics, prefabs and C# scripting | [Lab03-Physics-Prefabs-Scripting](Lab03-Physics-Prefabs-Scripting) |
 | 04 | VR Scene Setup | XR Plug-in Management, XR Interaction Toolkit, Android VR build | Coming soon |
 | 05 | Locomotion in VR | Continuous movement, turning, teleportation, gravity and jumping | Coming soon |
 | 06 | User Interface in VR | World-space canvas, UI interaction, scene switching | Coming soon |
