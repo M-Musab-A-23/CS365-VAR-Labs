@@ -12,7 +12,7 @@ Each lab has its own folder with a README, an implementation guide, the lab manu
 | 02 | Building and Navigating 3D Worlds | Scenes, transforms, parent-child hierarchy, terrain, vegetation, skybox, Windows build | [Lab02-3D-Worlds-and-Terrain](Lab02-3D-Worlds-and-Terrain) |
 | 03 | Controlling GameObject Behaviour | Physics, prefabs and C# scripting | [Lab03-Physics-Prefabs-Scripting](Lab03-Physics-Prefabs-Scripting) |
 | 04 | VR Scene Setup | XR Plug-in Management, XR Interaction Toolkit, Android VR build | [Lab04-VR-Scene-Setup](Lab04-VR-Scene-Setup) |
-| 05 | Locomotion in VR | Continuous movement, turning, teleportation, gravity and jumping | Coming soon |
+| 05 | Locomotion in VR | Continuous movement, turning, teleportation, gravity and jumping | [Lab05-VR-Locomotion](Lab05-VR-Locomotion) |
 | 06 | User Interface in VR | World-space canvas, UI interaction, scene switching | Coming soon |
 | 07 | 3D Model Design (Blender) | A house and a fruit basket from basic meshes, FBX export | Coming soon |
 | 08 | 3D Model Design II (Blender) | Modifiers, sculpting, UV mapping and texturing | Coming soon |
